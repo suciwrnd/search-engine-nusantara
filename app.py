@@ -1,5 +1,5 @@
 """
-Nusantara Kisah — Vertical Search Engine Warisan Budaya, Sejarah & Folklor Indonesia
+Nusantara — Vertical Search Engine Warisan Budaya, Sejarah & Folklor Indonesia
 Desain Antarmuka: Merah Budaya Keraton, Kayu Soga & Corak Batik Kawung / Tenun Songket
 Tipografi: Poppins | Kontras Tinggi | Tanpa Emoji | Performa Ringan & Cepat
 """
@@ -1531,8 +1531,8 @@ render_html(
 <div class="hero-inner">
 <div>
 <div class="hero-tag">Vertical Search Engine &middot; Khazanah Budaya &amp; Sejarah Indonesia</div>
-<h1>Nusantara Kisah</h1>
-<p>Mesin pencari temu-kembali informasi artikel budaya, sejarah kerajaan, dan cerita rakyat Indonesia. Bandingkan pemeringkatan <strong>TF-IDF (Vector Space Model)</strong> dan <strong>Okapi BM25</strong> secara berdampingan.</p>
+<h1>Nusantara Search</h1>
+<p>Mesin pencari informasi artikel budaya, sejarah kerajaan, dan cerita rakyat Indonesia. Bandingkan pemeringkatan <strong>TF-IDF (Vector Space Model)</strong> dan <strong>Okapi BM25</strong> secara berdampingan.</p>
 <div class="hero-pills">
 <span class="hero-pill"><strong>{len(R['docs'])}</strong> Dokumen Terindeks</span>
 <span class="hero-pill"><strong>{len(R['idx']['postings']):,}</strong> Kata Dasar Unik</span>
@@ -1841,7 +1841,7 @@ with tab_corpus:
 # TAB 4: METODOLOGI & ARSITEKTUR SISTEM
 # ------------------------------------------------------------------------------
 with tab_about:
-    section_header("Arsitektur Vertical Search Engine Nusantara Kisah", "Lima tahapan utama pembangunan sistem temu-kembali informasi")
+    section_header("Arsitektur Vertical Search Engine Nusantara Kisah", "Lima tahapan utama pembangunan sistem pencarian informasi")
     render_html(
         """
         <div class="method-grid">
