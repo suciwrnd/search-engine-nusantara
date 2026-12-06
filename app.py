@@ -33,7 +33,7 @@ except Exception:
 # 1. KONFIGURASI HALAMAN (TANPA EMOJI)
 # ==============================================================================
 st.set_page_config(
-    page_title="Nusantara Kisah | Mesin Pencari Budaya Indonesia",
+    page_title="Nusantara | Mesin Pencari Budaya Indonesia",
     page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded",
